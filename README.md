@@ -9,7 +9,7 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=php,nodejs,cs,dotnet,python" />
   </a>
-  <p><strong>Mobile, CMS & ERP</strong></p>
+  <p><strong>CMS & ERP</strong></p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=wordpress" />
     <img src="https://img.shields.io/badge/ADVPL-00A859?style=for-the-badge" alt="ADVPL"/>
