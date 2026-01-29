@@ -1,3 +1,7 @@
+
+<img width="1080" height="500" alt="image" src="https://github.com/user-attachments/assets/ab4ade1d-ce11-4252-93a5-a1e580fb3e0b" />
+
+
 ### 🛠️ Tecnologias e Ferramentas
 
 <div align="center">
